@@ -5,7 +5,7 @@
   <p><b>Full-Stack Developer | AI Enthusiast | Software Engineer</b></p>
 </div>
 
----
+--------
 
 ### 📖 About Me
 I’m a **Full-Stack Developer** building modern web applications and AI-powered solutions. I enjoy turning ideas into real, working products — from clean user interfaces to intelligent backend systems.
